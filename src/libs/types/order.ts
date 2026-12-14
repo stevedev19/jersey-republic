@@ -8,6 +8,7 @@ export interface OrderItem {
   itemPrice: number;
   orderId: ObjectId;
   productId:ObjectId;
+  itemSize?: string;
   createdAt: Date;
   updatedAt: Date;
 }
@@ -31,6 +32,7 @@ export interface OrderItemInput{
     itemQuantity: number;
     itemPrice: number;
     productId: ObjectId;
+    itemSize?: string;
     orderId?: ObjectId;
 }
 

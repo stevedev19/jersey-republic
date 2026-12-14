@@ -14,6 +14,7 @@ export enum Message {
     NO_DATA_FOUND = "No data is found!",
     CREATE_FAILED = "Create is failed!",
     UPDATE_FAILED = "Update is failed!",
+    OUT_OF_STOCK = "Some items in your basket are out of stock or not available in that quantity",
 
     USED_NICK_PHONE = "You are inserting already used nick or phone",
     NO_MEMBER_NICK = "No member with that member nick",
